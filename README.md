@@ -1,6 +1,8 @@
 ### ॐ • यजुर्वेदी • काण्व · अद्वैत वेदान्त साधक
 
-Questions that outlive answers — essays, experiments and open work on civilisation, time, debt, dharma and the systems humans build to remember.
+Vishal Mishra is a student of tradition, philosophy and the evolving relationship between knowledge, society and technology. Rooted in the Indian knowledge traditions and Advaita Vedanta, with several decades in technology, he writes on knowledge, institutions, civilisation and continuity.
+
+Questions that outlive answers — essays, experiments and open work.
 
 **Connect**
 - YouTube (The Sanatan Jagat): https://youtube.com/@thesanatanjagat
