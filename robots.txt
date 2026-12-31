@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adwaitvishal.github.io/adwaitvishal/sitemap.xml
