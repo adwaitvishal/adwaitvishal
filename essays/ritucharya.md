@@ -4,6 +4,7 @@ description: "Charaka's ritucharya: diet and conduct must change with the season
 date: 2026-12-31
 tags: [ayurveda, ritucharya, charaka, kala]
 lang: hi
+image: /images/ritucharya.webp
 published: true
 ---
 

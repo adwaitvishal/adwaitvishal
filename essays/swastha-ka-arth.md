@@ -4,6 +4,7 @@ description: "Ayurveda defines health not as absence of disease but as balance o
 date: 2026-12-28
 tags: [ayurveda, sushruta, swastha, sanatan-dharma]
 lang: hi
+image: /images/swastha.webp
 published: true
 ---
 

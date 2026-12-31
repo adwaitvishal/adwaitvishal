@@ -12,7 +12,8 @@
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.description }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
-<meta property="og:image" content="https://adwaitvishal.github.io/adwaitvishal/photo.jpg">
+<meta property="og:image" content="{{ page.image | default: '/photo.jpg' | absolute_url }}">
+<meta name="twitter:image" content="{{ page.image | default: '/photo.jpg' | absolute_url }}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","author":{"@type":"Person","name":"Vishal Mishra","url":"https://adwaitvishal.github.io/adwaitvishal/","sameAs":["https://www.instagram.com/adwaitvishal/","https://facebook.com/adwaitvishal","https://www.threads.net/@adwaitvishal","https://youtube.com/@thesanatanjagat"]},"publisher":{"@type":"Person","name":"Vishal Mishra"},"mainEntityOfPage":"{{ page.url | absolute_url }}","keywords":{{ page.tags | join: ', ' | jsonify }}}
@@ -39,6 +40,14 @@ footer a{color:#10131f}
 <h1>{{ page.title }}</h1>
 <p class="meta">{{ page.date | date: "%d %B %Y" }} · Vishal Mishra{% if page.tags %} · {{ page.tags | join: ", " }}{% endif %}</p>
 <article>{{ content }}</article>
+<div style="font-family:system-ui,sans-serif;margin:36px 0;padding:20px;background:#fffdf7;border:1px solid #e7dcc3;border-radius:16px">
+<strong>Share this essay</strong><br><br>
+<a href="https://wa.me/?text={{ page.title | url_encode }}%20{{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">WhatsApp</a> ·
+<a href="https://twitter.com/intent/tweet?text={{ page.title | url_encode }}&url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">X</a> ·
+<a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">Facebook</a> ·
+<a href="https://www.threads.net/intent/post?text={{ page.title | url_encode }}%20{{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">Threads</a> ·
+<a href="#" onclick="navigator.clipboard.writeText('{{ page.url | absolute_url }}');this.textContent='Copied!';return false;">Copy link</a>
+</div>
 <a class="back" href="{{ '/' | relative_url }}">← Back to all essays</a>
 <footer>© Vishal Mishra · <a href="https://www.instagram.com/adwaitvishal/">Instagram</a> · <a href="https://facebook.com/adwaitvishal">Facebook</a> · <a href="https://www.threads.net/@adwaitvishal">Threads</a> · <a href="https://youtube.com/@thesanatanjagat">YouTube</a> · <a href="mailto:adwaitvishal@outlook.com">Email</a></footer>
 </div></body></html>
