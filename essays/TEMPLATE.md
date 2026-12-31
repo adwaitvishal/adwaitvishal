@@ -7,4 +7,8 @@ lang: en
 published: false
 ---
 
-Write the essay in Markdown here. Set published: true when approved.
+Mangalacharan shloka first, then image:
+
+<figure><img src="{{ '/images/your-image.webp' | relative_url }}" alt="Describe image"><figcaption>Caption here.</figcaption></figure>
+
+Then write the essay in Markdown. Set published: true when approved.

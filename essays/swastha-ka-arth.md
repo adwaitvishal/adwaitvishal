@@ -10,6 +10,8 @@ published: true
 नमामि धन्वन्तरिमादिदेवं सुरासुरैर्वन्दितपादपद्मम्।
 लोके जरारुग्भयमृत्युनाशं धातारमीशं विविधौषधीनाम्॥
 
+<figure><img src="{{ '/images/swastha.webp' | relative_url }}" alt="Tulsi, lota and diya at dawn — Ayurveda and balance"><figcaption>स्वे स्थितः स्वस्थः — established in oneself.</figcaption></figure>
+
 आरोग्य केवल रोग का अभाव नहीं, अपने स्वरूप में स्थित होना है।
 
 हम प्रायः स्वास्थ्य को रोग की अनुपस्थिति समझ लेते हैं। आयुर्वेद की दृष्टि इससे गहरी है। आचार्य सुश्रुत कहते हैं —
