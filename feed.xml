@@ -1,0 +1,14 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Vishal Mishra — Essays</title>
+<link>https://adwaitvishal.github.io/adwaitvishal/</link>
+<description>Essays on Advaita Vedanta, astrology, dharma and civilisation.</description>
+<atom:link href="https://adwaitvishal.github.io/adwaitvishal/feed.xml" rel="self" type="application/rss+xml"/>
+{% assign essays = site.pages | where_exp: "p", "p.path contains 'essays/'" | where_exp: "p", "p.published != false" | sort: "date" | reverse %}
+{% for essay in essays %}{% if essay.title and essay.name != "TEMPLATE.md" %}
+<item><title>{{ essay.title | xml_escape }}</title><link>{{ essay.url | absolute_url }}</link><guid>{{ essay.url | absolute_url }}</guid><pubDate>{{ essay.date | date_to_rfc822 }}</pubDate><description>{{ essay.description | xml_escape }}</description></item>
+{% endif %}{% endfor %}
+</channel></rss>

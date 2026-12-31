@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Vishal Mishra — Essays" href="{{ '/feed.xml' | relative_url }}">
 <title>{{ page.title }} — Vishal Mishra</title>
 <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | truncate: 160 }}">
 <meta name="author" content="Vishal Mishra">
@@ -38,8 +40,12 @@ footer a{color:#10131f}
 <nav><a href="{{ '/' | relative_url }}"><strong>Vishal Mishra</strong></a><span><a href="{{ '/#essays' | relative_url }}">Essays</a> · <a href="https://youtube.com/@thesanatanjagat">YouTube</a></span></nav>
 <a class="back" href="{{ '/' | relative_url }}">← Back to home</a>
 <h1>{{ page.title }}</h1>
-<p class="meta">{{ page.date | date: "%d %B %Y" }} · Vishal Mishra{% if page.tags %} · {{ page.tags | join: ", " }}{% endif %}</p>
+<p class="meta">{{ page.date | date: "%d %B %Y" }} · Vishal Mishra{% if page.tags %} · {{ page.tags | join: ", " }}{% endif %} · {{ content | number_of_words | divided_by: 180 | plus: 1 }} min read</p>
 <article>{{ content }}</article>
+<div style="margin:36px 0"><h3 style="font-weight:500">More essays</h3>
+{% assign essays = site.pages | where_exp: "p", "p.path contains 'essays/'" | where_exp: "p", "p.published != false" | sort: "date" | reverse %}
+{% for essay in essays %}{% if essay.title and essay.url != page.url and essay.name != "TEMPLATE.md" %}<p><a href="{{ essay.url | relative_url }}" style="color:#e07a2f">{{ essay.title }}</a></p>{% endif %}{% endfor %}
+</div>
 <div style="font-family:system-ui,sans-serif;margin:36px 0;padding:20px;background:#fffdf7;border:1px solid #e7dcc3;border-radius:16px">
 <strong>Share this essay</strong><br><br>
 <a href="https://wa.me/?text={{ page.title | url_encode }}%20{{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">WhatsApp</a> ·
