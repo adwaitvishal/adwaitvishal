@@ -3,6 +3,7 @@ title: "The Age of an Idea, the Novelty of a Tool"
 description: "Why studying an ancient tradition while engaging modern systems is not a contradiction. A student of tradition, philosophy and technology on quality of understanding over age or novelty."
 date: 2026-12-31
 tags: [tradition, philosophy, technology, advaita-vedanta, civilisation]
+category: "Tradition & Technology"
 lang: en
 image: /images/age-of-an-idea.svg
 published: true

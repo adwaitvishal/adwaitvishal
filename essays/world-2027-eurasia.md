@@ -3,6 +3,7 @@ title: "The World in 2027, Part 4: Eurasia — The Battle for Corridors, Resourc
 description: "Part 4 of The World in 2027 examines Eurasia: corridors, resources, India-China-Turkey calculations, and the astrological signature through Parashari, Jaimini and Bhrigu."
 date: 2026-12-31
 tags: [world-2027, geopolitics, eurasia, india, vedic-astrology, bhrigu, jaimini]
+category: "World in 2027"
 lang: en
 image: /images/world-2027-eurasia.svg
 published: true

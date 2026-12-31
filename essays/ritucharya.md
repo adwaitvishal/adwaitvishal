@@ -3,6 +3,7 @@ title: "ऋतुचर्या: काल के साथ चलना — Ri
 description: "Charaka's ritucharya: diet and conduct must change with the season. Why one routine for the whole year exhausts body and mind."
 date: 2026-12-31
 tags: [ayurveda, ritucharya, charaka, kala]
+category: "Tradition"
 lang: hi
 image: /images/ritucharya.webp
 published: true

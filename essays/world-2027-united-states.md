@@ -3,6 +3,7 @@ title: "The World in 2027, Part 1: United States — The Price of Global Dominan
 description: "Four power shifts, one changing world order. Part 1 examines the United States in 2027: politics, economics, military posture, and the astrological signature through Parashari, Jaimini and Bhrigu."
 date: 2026-12-31
 tags: [world-2027, geopolitics, united-states, vedic-astrology, bhrigu, jaimini]
+category: "World in 2027"
 lang: en
 image: /images/world-2027-united-states.svg
 published: true

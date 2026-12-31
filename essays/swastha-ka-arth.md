@@ -3,6 +3,7 @@ title: "स्वस्थ का अर्थ — Swastha: Established in Onese
 description: "Ayurveda defines health not as absence of disease but as balance of dosha, agni and mind — Sushruta's definition of swastha, explained."
 date: 2026-12-28
 tags: [ayurveda, sushruta, swastha, sanatan-dharma]
+category: "Tradition"
 lang: hi
 image: /images/swastha.webp
 published: true

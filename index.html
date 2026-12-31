@@ -13,6 +13,9 @@ layout: null
 <meta name="keywords" content="Vishal Mishra, adwaitvishal, Bhrigu astrology, Jaimini astrology, Parashari astrology, Vedic astrology, Advaita Vedanta, Sanatan Jagat, Hindu civilisation, dharma, World in 2027 predictions">
 <meta name="author" content="Vishal Mishra">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="alternate" hreflang="en" href="https://adwaitvishal.github.io/adwaitvishal/">
+<link rel="alternate" hreflang="hi" href="https://adwaitvishal.github.io/adwaitvishal/#essays">
+<link rel="alternate" hreflang="x-default" href="https://adwaitvishal.github.io/adwaitvishal/">
 <link rel="canonical" href="https://adwaitvishal.github.io/adwaitvishal/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Vishal Mishra — Questions That Outlive Answers">
@@ -134,13 +137,19 @@ img{max-width:100%;height:auto}
 
 <section id="essays">
 <h2>Essays</h2>
-<p class="lead">Long-form notes on Vedanta, time and civilisation. New essays appear here automatically.</p>
-<div class="grid">
+<p class="lead">Categorised by inquiry, in English and हिन्दी. New essays appear here automatically.</p>
+<p><button class="btn" onclick="filterLang('all')">All · सभी</button> <button class="btn" onclick="filterLang('en')">English</button> <button class="btn" onclick="filterLang('hi')">हिन्दी</button></p>
 {% assign essays = site.pages | where_exp: "p", "p.path contains 'essays/'" | where_exp: "p", "p.published != false" | sort: "date" | reverse %}
-{% for essay in essays %}{% if essay.title and essay.name != "TEMPLATE.md" %}
-<article class="card"><h3><a href="{{ essay.url | relative_url }}">{{ essay.title }}</a></h3><p>{{ essay.description }}</p><p><small>{{ essay.date | date: "%d %B %Y" }}</small></p></article>
+{% assign cats = essays | map: "category" | uniq %}
+{% for cat in cats %}{% if cat %}
+<h3>{{ cat }}</h3>
+<div class="grid">
+{% for essay in essays %}{% if essay.category == cat and essay.title and essay.name != "TEMPLATE.md" %}
+<article class="card essay-card" data-lang="{{ essay.lang | default: 'en' }}" lang="{{ essay.lang | default: 'en' }}"><h3><a href="{{ essay.url | relative_url }}">{{ essay.title }}</a></h3><p>{{ essay.description }}</p><p><small>{{ essay.date | date: "%d %B %Y" }} · {% if essay.lang == 'hi' %}हिन्दी{% else %}English{% endif %}</small></p></article>
 {% endif %}{% endfor %}
 </div>
+{% endif %}{% endfor %}
+<script>function filterLang(l){document.querySelectorAll('.essay-card').forEach(function(c){c.style.display=(l==='all'||c.dataset.lang===l)?'':'none';});}</script>
 </section>
 <section>
 <h2>Reach out</h2>

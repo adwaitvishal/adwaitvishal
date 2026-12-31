@@ -3,6 +3,7 @@ title: "The World in 2027, Part 2: Russia and Ukraine — The Limits of Enduranc
 description: "Part 2 of The World in 2027 examines Russia and Ukraine: politics, economics, military endurance, and the astrological signature through Parashari, Jaimini and Bhrigu."
 date: 2026-12-31
 tags: [world-2027, geopolitics, russia, ukraine, vedic-astrology, bhrigu, jaimini]
+category: "World in 2027"
 lang: en
 image: /images/world-2027-russia-ukraine.svg
 published: true

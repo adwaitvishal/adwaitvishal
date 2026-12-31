@@ -3,6 +3,7 @@ title: "The World in 2027, Part 3: Europe — The Struggle for Strategic Indepen
 description: "Part 3 of The World in 2027 examines Europe: politics, economics, military readiness, and the astrological signature through Parashari, Jaimini and Bhrigu."
 date: 2026-12-31
 tags: [world-2027, geopolitics, europe, nato, vedic-astrology, bhrigu, jaimini]
+category: "World in 2027"
 lang: en
 image: /images/world-2027-europe.svg
 published: true
