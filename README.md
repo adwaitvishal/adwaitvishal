@@ -7,6 +7,7 @@ Questions that outlive answers — essays, experiments and open work on civilisa
 - Instagram: https://www.instagram.com/adwaitvishal/
 - Facebook: https://facebook.com/adwaitvishal
 - Threads: https://www.threads.net/@adwaitvishal
+- Email: adwaitvishal@outlook.com
 - Portfolio: https://adwaitvishal.github.io/adwaitvishal/
 
 > What are you building that will still make sense in a hundred years?
