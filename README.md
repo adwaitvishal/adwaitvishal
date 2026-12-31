@@ -3,6 +3,7 @@
 Questions that outlive answers — essays, experiments and open work on civilisation, time, debt, dharma and the systems humans build to remember.
 
 **Connect**
+- YouTube (The Sanatan Jagat): https://youtube.com/@thesanatanjagat
 - Instagram: https://www.instagram.com/adwaitvishal/
 - Facebook: https://facebook.com/adwaitvishal
 - Portfolio: https://adwaitvishal.github.io/adwaitvishal/
