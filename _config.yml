@@ -1,0 +1,17 @@
+title: Vishal Mishra — Questions That Outlive Answers
+description: Essays on Advaita Vedanta, Bhrigu, Jaimini and Parashari astrology, dharma and civilisation by Vishal Mishra.
+url: "https://adwaitvishal.github.io"
+baseurl: "/adwaitvishal"
+author: Vishal Mishra
+lang: en
+markdown: kramdown
+permalink: /essays/:title/
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope:
+      path: "essays"
+    values:
+      layout: essay
+      author: Vishal Mishra

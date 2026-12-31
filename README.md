@@ -6,6 +6,7 @@ Questions that outlive answers — essays, experiments and open work on civilisa
 - YouTube (The Sanatan Jagat): https://youtube.com/@thesanatanjagat
 - Instagram: https://www.instagram.com/adwaitvishal/
 - Facebook: https://facebook.com/adwaitvishal
+- Threads: https://www.threads.net/@adwaitvishal
 - Portfolio: https://adwaitvishal.github.io/adwaitvishal/
 
 > What are you building that will still make sense in a hundred years?
