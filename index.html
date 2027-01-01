@@ -81,10 +81,30 @@ footer a{color:var(--ink)}
 img{max-width:100%;height:auto}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+.menu-btn{background:none;border:1px solid var(--gold);border-radius:999px;width:52px;height:52px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.menu-btn span{display:block;width:22px;height:2px;background:var(--gold);transition:all .35s ease}
+.menu-btn.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.menu-btn.open span:nth-child(2){opacity:0;transform:scaleX(0)}
+.menu-btn.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.menu-panel{max-height:0;overflow:hidden;transition:max-height .45s ease;text-align:center}
+.menu-panel.open{max-height:420px}
+.menu-panel a{display:block;padding:12px;font-size:18px}
+</style>
 </head>
 <body>
 <div class="wrap">
-<nav aria-label="Primary"><strong>Vishal Mishra</strong><span><a href="#about"><i class="fa-solid fa-user" aria-hidden="true"></i> About</a><a href="#professional"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Professional Journey</a><a href="#projects"><i class="fa-solid fa-flask" aria-hidden="true"></i> Research &amp; Projects</a><a href="#essays"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Essays</a><a href="#interests"><i class="fa-solid fa-compass" aria-hidden="true"></i> Interests</a><a href="#connect"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Connect</a></span></nav>
+<nav aria-label="Primary"><strong>Vishal Mishra</strong><button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button></nav>
+<div class="menu-panel" id="menuPanel">
+<a href="#about"><i class="fa-solid fa-user" aria-hidden="true"></i> About</a>
+<a href="#professional"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Professional Journey</a>
+<a href="#projects"><i class="fa-solid fa-flask" aria-hidden="true"></i> Research &amp; Projects</a>
+<a href="#essays"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Essays</a>
+<a href="#interests"><i class="fa-solid fa-compass" aria-hidden="true"></i> Interests</a>
+<a href="#connect"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Connect</a>
+</div>
+<script>function toggleMenu(){var b=document.getElementById('menuBtn'),p=document.getElementById('menuPanel');b.classList.toggle('open');p.classList.toggle('open');b.setAttribute('aria-expanded',p.classList.contains('open'));}
+document.querySelectorAll('.menu-panel a').forEach(function(a){a.addEventListener('click',toggleMenu);});</script>
 
 <header class="hero">
 <img src="photo.jpg" decoding="async" fetchpriority="high" alt="Vishal Mishra — Advaita Vedanta practitioner, Puri" width="180" height="180" style="border-radius:50%;border:4px solid var(--gold);object-fit:cover;margin-bottom:28px">
